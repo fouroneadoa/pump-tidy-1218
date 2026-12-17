@@ -29,7 +29,7 @@ export interface Cfg {
 }
 
 export const DEFAULT_CFG: Cfg = {
-  coreBurst: 24, coreBuyers: 12, coreMaxBuyer: 0.25, coreSellRatio: 0.40,
+  coreBurst: 24, coreBuyers: 12, coreMaxBuyer: 0.25, coreSellRatio: 0.45,
   coreReserveLo: 24, coreReserveHi: 45, coreNearHigh: 0.65, coreAge: 50,
   coreSize: 0.28, coreRetLo: 0.02, coreRetHi: 0.4,
   paceTarget6h: 24, probeSize: 0.012, probeBurst: 3, probeBuyers: 5,
