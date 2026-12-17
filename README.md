@@ -6,7 +6,7 @@
 
 Pump.fun 6H paper-trading bot for the make.fun replay harness.
 
-Strategy: rare, selective core entries buy the pullback band (75-95% of
+Strategy: rare, selective core entries buy the pullback band (65-95% of
 the recent high) after a broad buy burst (at least 24 SOL in 60 slots,
 at least 12 buyers, no dominant buyer, limited sell share) into a
 mid-depth curve (24-45 SOL real reserve) whose price has not already

@@ -5,7 +5,7 @@
 // the round-trip pace (distinct mints per 6h) above the guardrail: they
 // are minimum-size, quality-filtered, and exited fast so their expected
 // cost stays tiny next to the core. Core entries buy the pullback band
-// (75-95% of the high) after a broad burst that has not already run
+// (65-95% of the high) after a broad burst that has not already run
 // more than 40% in the burst window; one small add at +12% is allowed
 // because duels showed it helps, a large pyramid did not.
 import type { Batch, BotState, OrderInput } from './vendor/makefun-bot.ts';
@@ -29,8 +29,8 @@ export interface Cfg {
 }
 
 export const DEFAULT_CFG: Cfg = {
-  coreBurst: 24, coreBuyers: 12, coreMaxBuyer: 0.35, coreSellRatio: 0.45,
-  coreReserveLo: 24, coreReserveHi: 45, coreNearHigh: 0.75, coreAge: 50,
+  coreBurst: 24, coreBuyers: 12, coreMaxBuyer: 0.25, coreSellRatio: 0.45,
+  coreReserveLo: 24, coreReserveHi: 45, coreNearHigh: 0.65, coreAge: 50,
   coreSize: 0.28, coreRetLo: 0.02, coreRetHi: 0.4,
   paceTarget6h: 24, probeSize: 0.012, probeBurst: 3, probeBuyers: 5,
   probeSellRatio: 0.55, probeReserveLo: 4, probeReserveHi: 45,
